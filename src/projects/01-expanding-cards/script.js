@@ -5,7 +5,7 @@ function handleExpandingCards(cards) {
         card.classList.remove("active");
       });
 
-      const target = e.target;
+      const target = e.target.parentElement;
       target.classList.add("active");
     }),
   );
