@@ -12,7 +12,6 @@ function main() {
       steps--;
       render();
     }
-    console.log(steps);
   };
 
   const handleIncreaseSteps = () => {
@@ -20,7 +19,6 @@ function main() {
       steps++;
       render();
     }
-    console.log(steps);
   };
 
   prevButton.addEventListener("click", handleDecreaseSteps);
