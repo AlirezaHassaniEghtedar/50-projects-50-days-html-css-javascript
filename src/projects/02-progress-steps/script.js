@@ -46,16 +46,22 @@ function main() {
 
     if (steps === 1) {
       prevButton.classList.add("de-active");
+      prevButton.disabled = true;
     } else {
       prevButton.classList.remove("de-active");
+      prevButton.disabled = false;
     }
 
     if (steps === dotSteps.length) {
       nextButton.classList.add("de-active");
+      nextButton.disabled = true;
     } else {
       nextButton.classList.remove("de-active");
+      nextButton.disabled = false;
     }
   };
+
+  render();
 }
 
 main();
