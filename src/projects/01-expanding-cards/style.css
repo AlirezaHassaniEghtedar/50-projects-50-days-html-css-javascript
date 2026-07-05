@@ -1,0 +1,88 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: "vazirmatn", sans-serif;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  block-size: 100dvh;
+  overflow: hidden;
+}
+
+.container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 2rem;
+
+  inline-size: calc(100% - 4rem);
+
+  .card {
+    position: relative;
+
+    border-radius: 1rem;
+    inline-size: 100%;
+    block-size: 90vh;
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    flex-grow: 0.5;
+    flex-shrink: 1;
+    flex-basis: 0;
+
+    cursor: pointer;
+
+    transition: flex 1s ease;
+
+    h3 {
+      opacity: 0;
+
+      position: absolute;
+      inset-inline-start: 1.5rem;
+      inset-block-end: 1rem;
+
+      font-size: 2rem;
+      color: white;
+
+      transition: opacity 0.3s ease;
+    }
+
+    &.active {
+      flex-grow: 5;
+      flex-shrink: 1;
+      flex-basis: 0;
+
+      h3 {
+        opacity: 1;
+        transition-duration: 2s;
+      }
+    }
+
+    &:nth-of-type(1) {
+      background-image: url("https://images.unsplash.com/photo-1558979158-65a1eaa08691?ixlib=rb-1.2.1&ixid=eyJhcHBfaWQiOjEyMDd9&auto=format&fit=crop&w=1350&q=80");
+    }
+    &:nth-of-type(2) {
+      background-image: url("https://images.unsplash.com/photo-1572276596237-5db2c3e16c5d?ixlib=rb-1.2.1&ixid=eyJhcHBfaWQiOjEyMDd9&auto=format&fit=crop&w=1350&q=80");
+    }
+    &:nth-of-type(3) {
+      background-image: url("https://images.unsplash.com/photo-1507525428034-b723cf961d3e?ixlib=rb-1.2.1&ixid=eyJhcHBfaWQiOjEyMDd9&auto=format&fit=crop&w=1353&q=80");
+    }
+    &:nth-of-type(4) {
+      background-image: url("https://images.unsplash.com/photo-1551009175-8a68da93d5f9?ixlib=rb-1.2.1&ixid=eyJhcHBfaWQiOjEyMDd9&auto=format&fit=crop&w=1351&q=80");
+    }
+    &:nth-of-type(5) {
+      background-image: url("https://images.unsplash.com/photo-1549880338-65ddcdfd017b?ixlib=rb-1.2.1&ixid=eyJhcHBfaWQiOjEyMDd9&auto=format&fit=crop&w=1350&q=80");
+    }
+  }
+}
