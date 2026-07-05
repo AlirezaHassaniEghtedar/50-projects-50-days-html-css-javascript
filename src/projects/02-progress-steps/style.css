@@ -1,0 +1,89 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: "vazirmatn", sans-serif;
+
+  display: grid;
+  align-items: center;
+  justify-items: center;
+
+  min-block-size: 100dvh;
+}
+
+.container {
+  display: grid;
+  justify-items: center;
+
+  gap: 3rem;
+
+  inline-size: calc(100% - 4rem);
+
+  .steps {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    inline-size: 100%;
+
+    div {
+      border: 2px solid lightgray;
+
+      border-radius: 999rem;
+
+      padding: 0.75rem;
+
+      display: flex;
+      align-items: center;
+      justify-content: center;
+
+      block-size: 100%;
+
+      aspect-ratio: 1 / 1;
+
+      &.active {
+        border-color: dodgerblue;
+      }
+    }
+
+    span {
+      inline-size: 5rem;
+      block-size: 0.25rem;
+      background-color: lightgray;
+
+      &.active {
+        background-color: dodgerblue;
+      }
+    }
+  }
+  .action-buttons {
+    display: flex;
+    gap: 1.5rem;
+
+    button {
+      border: none;
+      outline: none;
+
+      color: white;
+      background-color: dodgerblue;
+
+      font-size: 1.5rem;
+
+      padding: 1rem 2.5rem;
+
+      border-radius: 0.5rem;
+
+      cursor: pointer;
+
+      &.de-active {
+        background-color: lightgray;
+      }
+    }
+  }
+}
