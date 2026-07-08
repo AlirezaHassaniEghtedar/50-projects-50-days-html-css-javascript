@@ -12,8 +12,6 @@ window.onload = function () {
   let counter = 0;
   let currentBlurValue = Number(initialBlur);
 
-  console.log(steps);
-
   const interval = setInterval(() => {
     if (counter >= 100) {
       clearInterval(interval);
