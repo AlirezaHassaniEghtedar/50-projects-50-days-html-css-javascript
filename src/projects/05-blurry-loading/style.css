@@ -23,13 +23,34 @@ body {
 
   overflow: hidden;
 
+  position: relative;
+
+  .counter {
+    position: absolute;
+    inset: 0;
+
+    z-index: 1;
+
+    font-size: 5rem;
+
+    color: white;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    min-block-size: 100%;
+    inline-size: 100%;
+  }
+
   img {
+    grid-area: stack;
     object-fit: cover;
     object-position: center;
 
     inline-size: 100%;
     block-size: auto;
 
-    filter: blur(100px);
+    filter: blur(10px);
   }
 }
