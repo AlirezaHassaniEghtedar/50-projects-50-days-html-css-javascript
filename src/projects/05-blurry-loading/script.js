@@ -14,13 +14,14 @@ window.onload = function () {
 
   console.log(steps);
 
-  setInterval(() => {
-    if (counter < 100) {
-      counterElement.innerText = `${++counter}%`;
-      counterElement.style.opacity = `${100 - counter}%`;
-
-      currentBlurValue -= steps;
-      image.style.filter = `blur(${currentBlurValue}px)`;
+  const interval = setInterval(() => {
+    if (counter >= 100) {
+      clearInterval(interval);
     }
+    counterElement.innerText = `${++counter}%`;
+    counterElement.style.opacity = `${100 - counter}%`;
+
+    currentBlurValue -= steps;
+    image.style.filter = `blur(${currentBlurValue}px)`;
   }, 25);
 };
