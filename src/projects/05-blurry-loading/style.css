@@ -1,0 +1,35 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: "vazirmatn", sans-serif;
+
+  display: grid;
+  place-content: center;
+  place-items: center;
+
+  block-size: 100dvh;
+}
+
+.container {
+  inline-size: 100%;
+  block-size: 100%;
+
+  overflow: hidden;
+
+  img {
+    object-fit: cover;
+    object-position: center;
+
+    inline-size: 100%;
+    block-size: auto;
+
+    filter: blur(100px);
+  }
+}
