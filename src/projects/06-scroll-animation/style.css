@@ -1,0 +1,71 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: "vazirmatn", sans-serif;
+
+  display: grid;
+
+  align-items: start;
+  justify-content: center;
+
+  min-block-size: 100dvh;
+
+  overflow-x: hidden;
+
+  background-color: dodgerblue;
+}
+
+.container {
+  h1 {
+    color: white;
+
+    margin-block: 1rem;
+  }
+
+  .boxes {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+    gap: 1rem;
+
+    margin-block-end: 5rem;
+
+    .box {
+      padding: 3rem 5rem;
+      border-radius: 0.5rem;
+
+      transition: transform 0.7s ease;
+
+      visibility: hidden;
+
+      &:nth-of-type(odd) {
+        background-color: white;
+        transform: translateX(500%);
+      }
+
+      &:nth-of-type(even) {
+        background-color: navajowhite;
+        transform: translateX(-500%);
+      }
+
+      &.show {
+        transform: translateX(0);
+        visibility: visible;
+      }
+
+      p {
+        font-size: 1.5rem;
+        font-weight: 500;
+      }
+    }
+  }
+}
