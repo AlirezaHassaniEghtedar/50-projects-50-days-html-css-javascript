@@ -1,0 +1,110 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: "vazirmatn", sans-serif;
+
+  display: grid;
+  align-items: center;
+  justify-content: center;
+
+  min-block-size: 100dvh;
+
+  overflow: hidden;
+}
+
+.container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  block-size: 100%;
+
+  .ps5-section {
+    .overlay {
+      background-color: hsl(220 100% 25% / 50%);
+    }
+  }
+
+  .xbox-section {
+    .overlay {
+      background-color: hsla(0, 0%, 0%, 0.5);
+    }
+  }
+
+  > div {
+    display: grid;
+
+    grid-template-areas: "stack";
+
+    block-size: 100%;
+
+    inline-size: 50%;
+
+    transition: inline-size 700ms ease;
+
+    &.active {
+      inline-size: 75%;
+    }
+
+    &:has(~ .active),
+    &.active + div {
+      inline-size: 25%;
+    }
+
+    img {
+      grid-area: stack;
+
+      inline-size: 100%;
+      block-size: 100%;
+      object-fit: cover;
+    }
+    .overlay {
+      grid-area: stack;
+
+      inline-size: 100%;
+      block-size: 100%;
+
+      display: flex;
+      flex-direction: column;
+
+      align-items: center;
+      justify-content: center;
+
+      gap: 2rem;
+
+      h2 {
+        color: white;
+
+        font-size: 4.5rem;
+        font-weight: 900;
+      }
+      button {
+        grid-area: stack;
+
+        background-color: transparent;
+        color: white;
+        border: 2px solid white;
+
+        font-size: 2rem;
+        font-weight: 700;
+
+        text-transform: uppercase;
+
+        padding: 2rem 4rem;
+
+        cursor: pointer;
+
+        &:focus {
+          outline: none;
+        }
+      }
+    }
+  }
+}
